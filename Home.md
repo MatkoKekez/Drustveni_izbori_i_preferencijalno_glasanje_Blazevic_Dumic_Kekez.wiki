@@ -1,2 +1,3 @@
 Na stranici [Opis autentičnog problema](https://github.com/MatkoKekez/Drustveni_izbori_i_preferencijalno_glasanje_Blazevic_Dumic_Kekez/wiki/OPIS-AUTENTI%C4%8CNOG-PROBLEMA) nalazi se teorijski opis projekta.
+
 Na stranici [Analiza i interpretacija](https://github.com/MatkoKekez/Drustveni_izbori_i_preferencijalno_glasanje_Blazevic_Dumic_Kekez/wiki/Analiza-i-interpretacija-rezultata) nalazi se opis algoritama, matematička interpretacija rezultata, usporedba rezultata različitih algoritama i slično.
